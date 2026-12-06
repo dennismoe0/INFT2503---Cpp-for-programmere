@@ -11,3 +11,8 @@ build/
 *.tar.gz
 .DS_Store
 disregard/
+
+# CLion / clangd
+cmake-build-*/
+.idea/
+.cache/
